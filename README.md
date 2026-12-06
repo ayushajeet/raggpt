@@ -4,11 +4,7 @@ A Full-Stack Real-Time AI Chat Application built using React, Node.js, Express, 
 
 🌟 Live Demo
 
-🔴 Live Website:
-👉 https://y-nqukhwea1-iamharshitsharma518-5075s-projects.vercel.app/
 
-📂 GitHub Repository:
-👉 https://github.com/Harshit1224556/Chatgptmajorprojct
 
 📌 About The Project
 
@@ -162,7 +158,7 @@ Backend deployed on Render / Railway
 
 🧑‍💻 Author
 
-Harshit Sharma
+Ayush Raj
 Aspiring Full-Stack Developer 🚀
 Passionate about building scalable AI applications.
 
